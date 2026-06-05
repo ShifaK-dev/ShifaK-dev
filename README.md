@@ -25,6 +25,8 @@ Passionate about Cloud Computing, Linux, and DevOps
 
 ### Connect With Me
 
-LinkedIn: [Your LinkedIn URL]
+LinkedIn: [www.linkedin.com/in/shifa-k-46086336a]
+Vanity URL name
+
 
 GitHub: github.com/ShifaK-dev
