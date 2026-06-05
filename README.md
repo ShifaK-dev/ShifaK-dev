@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Shifa 👋
 
-<!--
-**ShifaK-dev/ShifaK-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring DevOps Engineer
 
-Here are some ideas to get you started:
+Passionate about Cloud Computing, Linux, and DevOps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies & Tools
+
+- Linux
+- Git & GitHub
+- Docker
+- AWS EC2
+- GitHub Actions
+- Nginx
+- Bash
+- Python
+
+### Featured Projects
+
+🔹 DevOps CI/CD Pipeline Project
+- Docker + GitHub Actions + AWS EC2
+
+🔹 DevOps Journey
+- 30-Day hands-on DevOps learning roadmap
+
+### Connect With Me
+
+LinkedIn: [Your LinkedIn URL]
+
+GitHub: github.com/ShifaK-dev
